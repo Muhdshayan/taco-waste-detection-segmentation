@@ -1,0 +1,4 @@
+# Ignore model artifacts and large files
+Weights/
+*.pt
+*.pth
